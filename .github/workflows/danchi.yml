@@ -1,0 +1,11 @@
+name: danchi
+on:
+  schedule: [{ cron: "0 15 * * *" }]
+  workflow_dispatch:
+  push: { branches: [main] }
+permissions: { contents: write }
+jobs:
+  lights:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: nishida-s-08/danchi@v1
