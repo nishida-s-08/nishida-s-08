@@ -34,4 +34,6 @@ I make small 3D places that open in a browser. No sign-up, nothing to install. M
 
 ## My year on GitHub
 
+Mostly dark so far. Each lit window is a day I was active here, and it is redrawn every night.
+
 [![My year on GitHub, one lit window for each active day](https://raw.githubusercontent.com/nishida-s-08/nishida-s-08/danchi/danchi.svg)](https://nishida-s-08.github.io/danchi/)
